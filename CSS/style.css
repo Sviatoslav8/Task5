@@ -1,0 +1,20 @@
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+.time{
+ 
+    width: 30px;
+    padding: 3;
+    background-color: blue;
+    color: white;
+}
+
+.nameTime{
+    background-color: gray;
+    color: orange;
+}
+p{
+    padding: 4px;
+}
